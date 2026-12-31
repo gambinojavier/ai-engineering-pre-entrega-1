@@ -149,7 +149,6 @@ pre-entrega-1/
 | `base.py` | Define la clase abstracta `BaseLLMClient` y los métodos comunes. |
 | `fabrica.py` | Selecciona el cliente mediante una Factory y contiene `AsyncLLMManager`, encargado de las consultas y los reintentos. |
 | `cliente_*.py` | Implementan la comunicación con cada proveedor o la simulación local. |
-| `tests/` | Contiene las pruebas automatizadas. |
 | `requirements.txt` | Lista las dependencias necesarias para ejecutar y probar el proyecto. |
 
 ### Funcionamiento interno
