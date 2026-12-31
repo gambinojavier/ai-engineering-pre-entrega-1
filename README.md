@@ -135,10 +135,6 @@ pre-entrega-1/
 ├── cliente_anthropic.py
 ├── cliente_gemini.py
 ├── cliente_mock.py
-├── tests/
-│   ├── test_schemas.py
-│   ├── test_clientes.py
-│   └── test_manager.py
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
